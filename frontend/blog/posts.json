@@ -1,7 +1,77 @@
 {
-  "last_updated": "2026-11-15",
+  "last_updated": "2026-12-02",
   "update_note": "Posts are refreshed automatically from trusted .org and .edu sources every two weeks.",
   "posts": [
+    {
+      "id": "cutaneous-larva-migrans",
+      "title": "Cutaneous Larva Migrans",
+      "summary": "Source: Merck & Co., Inc. Related MedlinePlus Pages: Skin Infections",
+      "url": "https://www.merckmanuals.com/home/skin-disorders/parasitic-skin-infections/cutaneous-larva-migrans",
+      "source": "MedlinePlus (NIH)",
+      "domain": "medlineplus.gov",
+      "category": "study",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "diagnosis-of-skin-disorders",
+      "title": "Diagnosis of Skin Disorders",
+      "summary": "Related MedlinePlus Pages: Skin Conditions",
+      "url": "https://www.merckmanuals.com/home/skin-disorders/biology-of-the-skin/diagnosis-of-skin-disorders",
+      "source": "MedlinePlus (NIH)",
+      "domain": "medlineplus.gov",
+      "category": "study",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "descriptions-of-skin-marks-growths-and-color-changes",
+      "title": "Descriptions of Skin Marks, Growths, and Color Changes",
+      "summary": "Source: Merck & Co., Inc. Related MedlinePlus Pages: Skin Conditions",
+      "url": "https://www.merckmanuals.com/home/skin-disorders/biology-of-the-skin/descriptions-of-skin-marks-growths-and-color-changes",
+      "source": "MedlinePlus (NIH)",
+      "domain": "medlineplus.gov",
+      "category": "study",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "11-tips-to-prevent-nail-fungus",
+      "title": "11 Tips to Prevent Nail Fungus",
+      "summary": "Source: American Academy of Dermatology - Related MedlinePlus Pages: Fungal Infections",
+      "url": "https://www.aad.org/public/diseases/a-z/prevent-another-nail-infection?NoAds",
+      "source": "MedlinePlus (NIH)",
+      "domain": "medlineplus.gov",
+      "category": "advice",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "hyperpigmentation",
+      "title": "Hyperpigmentation",
+      "summary": "Source: Merck & Co., Inc. Related MedlinePlus Pages: Skin Pigmentation Disorders",
+      "url": "https://www.merckmanuals.com/home/skin-disorders/pigment-disorders/hyperpigmentation",
+      "source": "MedlinePlus (NIH)",
+      "domain": "medlineplus.gov",
+      "category": "study",
+      "published": "2026-11-23"
+    },
+    {
+      "id": "skin-cancer-warrior-warns-your-skin-never-forgets",
+      "title": "Skin Cancer Warrior Warns: Your Skin Never Forgets",
+      "summary": "Sara Eggenberger never thought about skin cancer, until it happened to her. When she was diagnosed with an aggressive type of basal cell carcinoma, on her face, the NewBeauty editor and television personality understood how serious skin cancer can be. She shares her story to r…",
+      "url": "https://www.skincancer.org/blog/skin-cancer-warrior-warns-your-skin-never-forgets/",
+      "source": "Skin Cancer Foundation",
+      "domain": "skincancer.org",
+      "category": "advice",
+      "published": "2026-11-18"
+    },
+    {
+      "id": "your-national-healthy-skin-month-update",
+      "title": "Your National Healthy Skin Month Update",
+      "summary": "During National Healthy Skin Month (and every month of the year), we encourage you to pay careful attention and focus on skin health.",
+      "url": "https://www.skincancer.org/blog/your-national-healthy-skin-month-update/",
+      "source": "Skin Cancer Foundation",
+      "domain": "skincancer.org",
+      "category": "advice",
+      "published": "2026-11-18"
+    },
     {
       "id": "your-october-update-sun-damage-your-eyes",
       "title": "Your October Update: Sun Damage & Your Eyes",
@@ -171,76 +241,6 @@
       "domain": "skincancer.org",
       "category": "advice",
       "published": "2026-08-12"
-    },
-    {
-      "id": "teen-warns-tanmaxxing-is-skin-cancer-maxxing",
-      "title": "Teen Warns: Tanmaxxing Is Skin Cancer Maxxing",
-      "summary": "Tanmaxxing is a popular trend among teens, despite a mountain of evidence about the dangers of UV radiation and increased skin cancer risk. The trend has prompted one teen to speak up by sharing the truth about tanmaxxing.",
-      "url": "https://www.skincancer.org/blog/teen-warns-tanmaxxing-is-skin-cancer-maxxing/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-08-12"
-    },
-    {
-      "id": "the-skin-cancer-risk-he-never-knew",
-      "title": "The Skin Cancer Risk He Never Knew",
-      "summary": "Immunosuppressants are lifesaving for patients with solid organ transplants. However, these medications leave the body more vulnerable to infections and skin cancer.",
-      "url": "https://www.skincancer.org/blog/the-skin-cancer-risk-he-never-knew/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-08-12"
-    },
-    {
-      "id": "hidradenitis-suppurativa-managing-painful-skin-bumps-in-kids-and-teens",
-      "title": "Hidradenitis Suppurativa: Managing Painful Skin Bumps in Kids and Teens",
-      "summary": "Source: American Academy of Pediatrics Related MedlinePlus Pages: Hidradenitis Suppurativa",
-      "url": "https://www.healthychildren.org/English/health-issues/conditions/skin/Pages/hidradenitis-suppurativa-managing-painful-skin-bumps-in-kids-&-teens.aspx",
-      "source": "MedlinePlus (NIH)",
-      "domain": "medlineplus.gov",
-      "category": "study",
-      "published": "2026-08-10"
-    },
-    {
-      "id": "2026-destination-healthy-skin-mid-season-update-more-than-1-400-screenings-to-da",
-      "title": "2026 Destination Healthy Skin Mid-Season Update: More Than 1,400 Screenings to Date!",
-      "summary": "From April to July 2026, the Destination Healthy Skin free skin cancer screening and education program traveled down the East coast and all around the South. At the halfway point in the journey, volunteer providers screened more than 1,400 people.",
-      "url": "https://www.skincancer.org/blog/mid-season-destination-healthy-skin-update-more-than-1400-screenings-in-2026/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-08-03"
-    },
-    {
-      "id": "ask-the-expert-is-sunlight-dangerous-for-animals",
-      "title": "Ask the Expert: Is Sunlight Dangerous for Animals?",
-      "summary": "Does your cat, dog or other pet love to lie in the sun? Yes, they can get skin cancer! Here, risk factors and warning signs to watch for.",
-      "url": "https://www.skincancer.org/blog/ask-the-expert-is-sunlight-dangerous-for-animals/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-08-03"
-    },
-    {
-      "id": "you-are-not-a-failure",
-      "title": "You Are Not a Failure!",
-      "summary": "Despite the many lifesaving breakthroughs in treatment for advanced skin cancer in the past 15 years, not every patient responds to them. That “f” word is often used as medical shorthand to describe an unsuccessful treatment. But is it time to retire it? Patients and doctors s…",
-      "url": "https://www.skincancer.org/blog/you-are-not-a-failure/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-08-03"
-    },
-    {
-      "id": "your-july-update-the-truth-about-sunburn",
-      "title": "Your July Update: The Truth About Sunburn",
-      "summary": "July is UV Safety Awareness Month and we want to share the truth about sunburn. It hurts, it happens fast and it causes lasting damage to your skin. You may not know this, but your skin remembers your sunburn long after it’s gone. The facts:",
-      "url": "https://www.skincancer.org/blog/your-july-update-the-truth-about-sunburn/",
-      "source": "Skin Cancer Foundation",
-      "domain": "skincancer.org",
-      "category": "advice",
-      "published": "2026-07-15"
     }
   ]
 }
